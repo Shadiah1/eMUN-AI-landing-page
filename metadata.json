@@ -1,0 +1,6 @@
+{
+  "name": "eMuN AI — AI Health Companion",
+  "description": "AI-powered health companion for people living with sickle cell disease and chronic conditions, turning everyday health data into personalized insights and meaningful action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
